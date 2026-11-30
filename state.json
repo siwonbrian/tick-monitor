@@ -8,107 +8,107 @@
     "options": {
       "383918560": {
         "name": "SWITCH 마리오 카트 8 디럭스",
-        "stock": 180,
+        "stock": 300,
         "unlimited": false
       },
       "383918562": {
         "name": "SWITCH 슈퍼 마리오 3D 월드+퓨리 월드",
-        "stock": 35,
+        "stock": 99,
         "unlimited": false
       },
       "383918563": {
         "name": "SWITCH 슈퍼 마리오 오디세이",
-        "stock": 48,
+        "stock": 148,
         "unlimited": false
       },
       "383918565": {
         "name": "SWITCH 뉴 슈퍼마리오 브라더스 U 디럭스",
-        "stock": 12,
+        "stock": 100,
         "unlimited": false
       },
       "383918566": {
         "name": "SWITCH 슈퍼 스매시브라더스 얼티밋",
-        "stock": 44,
+        "stock": 100,
         "unlimited": false
       },
       "383918568": {
         "name": "SWITCH 별의 커비 Wii 디럭스",
-        "stock": 40,
+        "stock": 49,
         "unlimited": false
       },
       "383918569": {
         "name": "SWITCH 별의 커비 디스커버리",
-        "stock": 78,
+        "stock": 199,
         "unlimited": false
       },
       "472721943": {
         "name": "SWITCH 별의 커비 스타 얼라이즈",
-        "stock": 36,
+        "stock": 100,
         "unlimited": false
       },
       "472721944": {
         "name": "SWITCH 루이지 맨션 2 HD",
-        "stock": 15,
+        "stock": 20,
         "unlimited": false
       },
       "472721945": {
         "name": "SWITCH 슈퍼 마리오브라더스 원더",
-        "stock": 86,
+        "stock": 199,
         "unlimited": false
       },
       "472721946": {
         "name": "SWITCH 스플래툰3",
-        "stock": 95,
+        "stock": 150,
         "unlimited": false
       },
       "472721947": {
         "name": "SWITCH 포켓몬 레전드 아르세우스",
-        "stock": 0,
+        "stock": 199,
         "unlimited": false
       },
       "472721948": {
         "name": "SWITCH 루이지 맨션 3",
-        "stock": 5,
+        "stock": 100,
         "unlimited": false
       },
       "472721952": {
         "name": "SWITCH 포켓몬스터바이올렛",
-        "stock": 70,
+        "stock": 100,
         "unlimited": false
       },
       "472721953": {
         "name": "SWITCH 포켓몬스터 스칼렛",
-        "stock": 86,
+        "stock": 100,
         "unlimited": false
       },
       "472721954": {
         "name": "SWITCH 모여봐요 동물의 숲",
-        "stock": 275,
+        "stock": 496,
         "unlimited": false
       },
       "861611819": {
         "name": "SWITCH 슈퍼 마리오 파티 잼버리",
-        "stock": 160,
+        "stock": 199,
         "unlimited": false
       },
       "861611820": {
         "name": "SWITCH 젤다의 전설 지혜의 투영",
-        "stock": 0,
+        "stock": 39,
         "unlimited": false
       },
       "861611821": {
         "name": "SWITCH 포켓몬스터 소드",
-        "stock": 0,
+        "stock": 47,
         "unlimited": false
       },
       "861611822": {
         "name": "SWITCH 포켓몬스터 실드",
-        "stock": 0,
+        "stock": 48,
         "unlimited": false
       },
       "879304169": {
         "name": "SWITCH 피크민 4",
-        "stock": 97,
+        "stock": 100,
         "unlimited": false
       }
     }
@@ -120,55 +120,63 @@
     },
     "13668893": {
       "name": "닌텐도 스위치 리듬 천국 미라클 스타즈",
-      "sellingPrice": 64800
+      "sellingPrice": 61800
     },
     "14398519": {
       "name": "닌텐도 스위치2 젤다의 전설 시간의 오카리나",
       "sellingPrice": 88000
     },
+    "11559816": {
+      "name": "닌텐도 스위치2 젤다의 전설 브레스 오브 더 와일드 Nintendo Switch 2 Edition",
+      "sellingPrice": 79800
+    },
     "12794377": {
       "name": "닌텐도 스위치2 포켓몬 포코피아",
-      "sellingPrice": 88000
+      "sellingPrice": 83000
     },
     "13711715": {
       "name": "닌텐도 스위치2 스플래툰 레이더스",
-      "sellingPrice": 73000
+      "sellingPrice": 71000
     },
     "11559807": {
       "name": "닌텐도 스위치2 마리오 카트 월드",
-      "sellingPrice": 98000
+      "sellingPrice": 88000
     },
     "13011810": {
       "name": "닌텐도 스위치2 슈퍼 마리오브라더스 원더+다 함께 방울 파크",
-      "sellingPrice": 84800
+      "sellingPrice": 79800
     },
     "12670051": {
       "name": "닌텐도 스위치2 모여봐요 동물의 숲 Nintendo Switch 2 Edition",
-      "sellingPrice": 69800
+      "sellingPrice": 64800
     },
     "11716711": {
       "name": "닌텐도 스위치2 동키콩 바난자",
-      "sellingPrice": 88000
+      "sellingPrice": 83000
+    },
+    "11559818": {
+      "name": "닌텐도 스위치2 젤다의 전설 티어스 오브 더 킹덤 Nintendo Switch 2 Edition",
+      "sellingPrice": 79800
     },
     "12173958": {
       "name": "닌텐도 스위치2 포켓몬 레전드 ZA",
-      "sellingPrice": 79800
+      "sellingPrice": 70000
     },
     "11990827": {
       "name": "닌텐도 스위치2 별의 커비 디스커버리+스타리 월드",
-      "sellingPrice": 84800
+      "sellingPrice": 79800
     },
     "13422794": {
       "name": "닌텐도 스위치2 요시와 신기한 도감 예약판(아크릴 스탠드 증정)",
-      "sellingPrice": 78000
+      "sellingPrice": 71000
     },
     "13103376": {
       "name": "닌텐도 스위치 친구모아 아일랜드 두근두근 라이프",
-      "sellingPrice": 64800
+      "sellingPrice": 62800
     },
     "11801840": {
       "name": "닌텐도 스위치2 슈퍼 마리오 파티 잼버리+잼버리 TV",
-      "sellingPrice": 84800
+      "sellingPrice": 79800
     },
     "13662337": {
       "name": "닌텐도 스위치2 스타폭스",
@@ -270,10 +278,6 @@
       "name": "닌텐도 스위치1 전용 문어 조이콘버튼 스틱 커버 긱쉐어 타코야키",
       "sellingPrice": 8000
     },
-    "14012817": {
-      "name": "닌텐도 스위치2 오비탈스(마우스패드 증정)",
-      "sellingPrice": 56000
-    },
     "12596021": {
       "name": "닌텐도 스위치 스미코구라시 만들어 봐요 멋진 스미코섬",
       "sellingPrice": 59800
@@ -281,6 +285,10 @@
     "14313541": {
       "name": "닌텐도 스위치 파이널 판타지 레조넌스 초회판",
       "sellingPrice": 65800
+    },
+    "14012817": {
+      "name": "닌텐도 스위치2 오비탈스(마우스패드 증정)",
+      "sellingPrice": 56000
     },
     "14313548": {
       "name": "닌텐도 스위치2 드래곤즈 도그마 2 다크 어리즌 초회판",
