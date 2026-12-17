@@ -8,7 +8,7 @@
     "options": {
       "383918560": {
         "name": "SWITCH 마리오 카트 8 디럭스",
-        "stock": 667,
+        "stock": 665,
         "unlimited": false
       },
       "383918562": {
@@ -18,7 +18,7 @@
       },
       "383918563": {
         "name": "SWITCH 슈퍼 마리오 오디세이",
-        "stock": 250,
+        "stock": 249,
         "unlimited": false
       },
       "383918565": {
@@ -63,7 +63,7 @@
       },
       "472721947": {
         "name": "SWITCH 포켓몬 레전드 아르세우스",
-        "stock": 258,
+        "stock": 257,
         "unlimited": false
       },
       "472721948": {
@@ -78,12 +78,12 @@
       },
       "472721953": {
         "name": "SWITCH 포켓몬스터 스칼렛",
-        "stock": 78,
+        "stock": 77,
         "unlimited": false
       },
       "472721954": {
         "name": "SWITCH 모여봐요 동물의 숲",
-        "stock": 961,
+        "stock": 959,
         "unlimited": false
       },
       "861611819": {
@@ -108,7 +108,7 @@
       },
       "879304169": {
         "name": "SWITCH 피크민 4",
-        "stock": 75,
+        "stock": 76,
         "unlimited": false
       }
     }
@@ -418,10 +418,6 @@
       "name": "닌텐도 스위치2 진격의 거인 3 초회판(12/9 출고)",
       "sellingPrice": 79800
     },
-    "14272099": {
-      "name": "닌텐도 스위치2 닌텐도 스위치 스포츠 리조트(무선 줄넘기 증정)",
-      "sellingPrice": 68000
-    },
     "13703239": {
       "name": "[NS 2] 닌텐도 스위치 2 포켓몬 포코피아",
       "sellingPrice": 89800
@@ -625,10 +621,6 @@
     "9236334": {
       "name": "닌텐도 스위치 엘 샤다이 : 메타트론의 승천 HD 리마스터 + 스위치 사용가능 이어폰",
       "sellingPrice": 42000
-    },
-    "4137359": {
-      "name": "SWITCH 포켓몬스터 실드",
-      "sellingPrice": 59800
     },
     "11660514": {
       "name": "[NS 2] 닌텐도 스위치 2 용과 같이0 맹세의 장소 Director's Cut",
