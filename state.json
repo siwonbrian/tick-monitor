@@ -8,7 +8,7 @@
     "options": {
       "383918560": {
         "name": "SWITCH 마리오 카트 8 디럭스",
-        "stock": 668,
+        "stock": 667,
         "unlimited": false
       },
       "383918562": {
@@ -18,7 +18,7 @@
       },
       "383918563": {
         "name": "SWITCH 슈퍼 마리오 오디세이",
-        "stock": 251,
+        "stock": 250,
         "unlimited": false
       },
       "383918565": {
@@ -28,7 +28,7 @@
       },
       "383918566": {
         "name": "SWITCH 슈퍼 스매시브라더스 얼티밋",
-        "stock": 187,
+        "stock": 186,
         "unlimited": false
       },
       "383918568": {
@@ -78,17 +78,17 @@
       },
       "472721953": {
         "name": "SWITCH 포켓몬스터 스칼렛",
-        "stock": 77,
+        "stock": 78,
         "unlimited": false
       },
       "472721954": {
         "name": "SWITCH 모여봐요 동물의 숲",
-        "stock": 960,
+        "stock": 961,
         "unlimited": false
       },
       "861611819": {
         "name": "SWITCH 슈퍼 마리오 파티 잼버리",
-        "stock": 437,
+        "stock": 436,
         "unlimited": false
       },
       "861611820": {
@@ -98,7 +98,7 @@
       },
       "861611821": {
         "name": "SWITCH 포켓몬스터 소드",
-        "stock": 77,
+        "stock": 76,
         "unlimited": false
       },
       "861611822": {
@@ -108,7 +108,7 @@
       },
       "879304169": {
         "name": "SWITCH 피크민 4",
-        "stock": 76,
+        "stock": 75,
         "unlimited": false
       }
     }
@@ -361,10 +361,6 @@
     "12173975": {
       "name": "닌텐도 스위치 포켓몬 레전드 ZA",
       "sellingPrice": 69800
-    },
-    "4053553": {
-      "name": "[닌텐도 스위치] 별의 커비 디스커버리",
-      "sellingPrice": 68000
     },
     "12071269": {
       "name": "[NS 2] 닌텐도 스위치2 슈퍼 마리오 파티 잼버리 스위치 2 에디션+잼버리 TV",
