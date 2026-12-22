@@ -8,17 +8,17 @@
     "options": {
       "383918560": {
         "name": "SWITCH 마리오 카트 8 디럭스",
-        "stock": 661,
+        "stock": 660,
         "unlimited": false
       },
       "383918562": {
         "name": "SWITCH 슈퍼 마리오 3D 월드+퓨리 월드",
-        "stock": 130,
+        "stock": 129,
         "unlimited": false
       },
       "383918563": {
         "name": "SWITCH 슈퍼 마리오 오디세이",
-        "stock": 244,
+        "stock": 242,
         "unlimited": false
       },
       "383918565": {
@@ -38,7 +38,7 @@
       },
       "383918569": {
         "name": "SWITCH 별의 커비 디스커버리",
-        "stock": 374,
+        "stock": 373,
         "unlimited": false
       },
       "472721943": {
@@ -63,7 +63,7 @@
       },
       "472721947": {
         "name": "SWITCH 포켓몬 레전드 아르세우스",
-        "stock": 255,
+        "stock": 253,
         "unlimited": false
       },
       "472721948": {
@@ -83,12 +83,12 @@
       },
       "472721954": {
         "name": "SWITCH 모여봐요 동물의 숲",
-        "stock": 953,
+        "stock": 952,
         "unlimited": false
       },
       "861611819": {
         "name": "SWITCH 슈퍼 마리오 파티 잼버리",
-        "stock": 420,
+        "stock": 418,
         "unlimited": false
       },
       "861611820": {
@@ -229,6 +229,10 @@
     "14106224": {
       "name": "[NS 2 전용] 닌텐도 스위치2 귀멸의칼날 히노카미 혈풍담2+무한성편 제1장 (예약특전 포함)",
       "sellingPrice": 72800
+    },
+    "9458362": {
+      "name": "닌텐도 스위치 짱구는 못말려! 탄광마을의 흰둥이 한글판",
+      "sellingPrice": 69000
     },
     "14012817": {
       "name": "닌텐도 스위치2 오비탈스(마우스패드 증정)",
