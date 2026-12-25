@@ -8,7 +8,7 @@
     "options": {
       "383918560": {
         "name": "SWITCH 마리오 카트 8 디럭스",
-        "stock": 653,
+        "stock": 652,
         "unlimited": false
       },
       "383918562": {
@@ -18,7 +18,7 @@
       },
       "383918563": {
         "name": "SWITCH 슈퍼 마리오 오디세이",
-        "stock": 238,
+        "stock": 235,
         "unlimited": false
       },
       "383918565": {
@@ -38,7 +38,7 @@
       },
       "383918569": {
         "name": "SWITCH 별의 커비 디스커버리",
-        "stock": 369,
+        "stock": 366,
         "unlimited": false
       },
       "472721943": {
@@ -63,12 +63,12 @@
       },
       "472721947": {
         "name": "SWITCH 포켓몬 레전드 아르세우스",
-        "stock": 250,
+        "stock": 249,
         "unlimited": false
       },
       "472721948": {
         "name": "SWITCH 루이지 맨션 3",
-        "stock": 76,
+        "stock": 75,
         "unlimited": false
       },
       "472721952": {
@@ -78,12 +78,12 @@
       },
       "472721953": {
         "name": "SWITCH 포켓몬스터 스칼렛",
-        "stock": 72,
+        "stock": 71,
         "unlimited": false
       },
       "472721954": {
         "name": "SWITCH 모여봐요 동물의 숲",
-        "stock": 950,
+        "stock": 948,
         "unlimited": false
       },
       "861611819": {
@@ -93,7 +93,7 @@
       },
       "861611820": {
         "name": "SWITCH 젤다의 전설 지혜의 투영",
-        "stock": 23,
+        "stock": 21,
         "unlimited": false
       },
       "861611821": {
@@ -193,10 +193,6 @@
     "14176773": {
       "name": "닌텐도 스위치 애프터러브 EP(4대 특전 포함)",
       "sellingPrice": 45800
-    },
-    "3530581": {
-      "name": "닌텐도 스위치 모여봐요 동물의 숲 해피 홈 파라다이스",
-      "sellingPrice": 39000
     },
     "5838540": {
       "name": "[닌텐도] SWITCH 잇 테이크 투 한글판",
