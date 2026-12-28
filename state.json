@@ -8,7 +8,7 @@
     "options": {
       "383918560": {
         "name": "SWITCH 마리오 카트 8 디럭스",
-        "stock": 643,
+        "stock": 641,
         "unlimited": false
       },
       "383918562": {
@@ -18,7 +18,7 @@
       },
       "383918563": {
         "name": "SWITCH 슈퍼 마리오 오디세이",
-        "stock": 228,
+        "stock": 227,
         "unlimited": false
       },
       "383918565": {
@@ -38,7 +38,7 @@
       },
       "383918569": {
         "name": "SWITCH 별의 커비 디스커버리",
-        "stock": 355,
+        "stock": 352,
         "unlimited": false
       },
       "472721943": {
@@ -63,12 +63,12 @@
       },
       "472721947": {
         "name": "SWITCH 포켓몬 레전드 아르세우스",
-        "stock": 239,
+        "stock": 236,
         "unlimited": false
       },
       "472721948": {
         "name": "SWITCH 루이지 맨션 3",
-        "stock": 71,
+        "stock": 70,
         "unlimited": false
       },
       "472721952": {
@@ -83,22 +83,22 @@
       },
       "472721954": {
         "name": "SWITCH 모여봐요 동물의 숲",
-        "stock": 942,
+        "stock": 937,
         "unlimited": false
       },
       "861611819": {
         "name": "SWITCH 슈퍼 마리오 파티 잼버리",
-        "stock": 405,
+        "stock": 399,
         "unlimited": false
       },
       "861611820": {
         "name": "SWITCH 젤다의 전설 지혜의 투영",
-        "stock": 16,
+        "stock": 17,
         "unlimited": false
       },
       "861611821": {
         "name": "SWITCH 포켓몬스터 소드",
-        "stock": 66,
+        "stock": 65,
         "unlimited": false
       },
       "861611822": {
@@ -198,10 +198,6 @@
       "name": "닌텐도 스위치2 스텔라 블레이드 컴플리트 에디션",
       "sellingPrice": 69800
     },
-    "3530581": {
-      "name": "닌텐도 스위치 모여봐요 동물의 숲 해피 홈 파라다이스",
-      "sellingPrice": 39000
-    },
     "5838540": {
       "name": "[닌텐도] SWITCH 잇 테이크 투 한글판",
       "sellingPrice": 47800
@@ -261,10 +257,6 @@
     "5602527": {
       "name": "닌텐도 스위치 베요네타 3 +스위치사용가능이어폰",
       "sellingPrice": 63000
-    },
-    "13793210": {
-      "name": "닌텐도 스위치2 디지몬 스토리 타임 스트레인저 초회판(플레이어블 카드 증정)",
-      "sellingPrice": 72800
     },
     "2474445": {
       "name": "닌텐도 스위치 아키바스 트립 헬바운드 디브리프드 한글판",
