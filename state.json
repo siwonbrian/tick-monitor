@@ -8,107 +8,107 @@
     "options": {
       "383918560": {
         "name": "SWITCH 마리오 카트 8 디럭스",
-        "stock": 640,
+        "stock": 619,
         "unlimited": false
       },
       "383918562": {
         "name": "SWITCH 슈퍼 마리오 3D 월드+퓨리 월드",
-        "stock": 127,
+        "stock": 124,
         "unlimited": false
       },
       "383918563": {
         "name": "SWITCH 슈퍼 마리오 오디세이",
-        "stock": 225,
+        "stock": 208,
         "unlimited": false
       },
       "383918565": {
         "name": "SWITCH 뉴 슈퍼마리오 브라더스 U 디럭스",
-        "stock": 107,
+        "stock": 101,
         "unlimited": false
       },
       "383918566": {
         "name": "SWITCH 슈퍼 스매시브라더스 얼티밋",
-        "stock": 173,
+        "stock": 170,
         "unlimited": false
       },
       "383918568": {
         "name": "SWITCH 별의 커비 Wii 디럭스",
-        "stock": 14,
+        "stock": 10,
         "unlimited": false
       },
       "383918569": {
         "name": "SWITCH 별의 커비 디스커버리",
-        "stock": 352,
+        "stock": 337,
         "unlimited": false
       },
       "472721943": {
         "name": "SWITCH 별의 커비 스타 얼라이즈",
-        "stock": 185,
+        "stock": 183,
         "unlimited": false
       },
       "472721944": {
         "name": "SWITCH 루이지 맨션 2 HD",
-        "stock": 16,
+        "stock": 13,
         "unlimited": false
       },
       "472721945": {
         "name": "SWITCH 슈퍼 마리오브라더스 원더",
-        "stock": 272,
+        "stock": 264,
         "unlimited": false
       },
       "472721946": {
         "name": "SWITCH 스플래툰3",
-        "stock": 235,
+        "stock": 232,
         "unlimited": false
       },
       "472721947": {
         "name": "SWITCH 포켓몬 레전드 아르세우스",
-        "stock": 234,
+        "stock": 216,
         "unlimited": false
       },
       "472721948": {
         "name": "SWITCH 루이지 맨션 3",
-        "stock": 69,
+        "stock": 64,
         "unlimited": false
       },
       "472721952": {
         "name": "SWITCH 포켓몬스터바이올렛",
-        "stock": 110,
+        "stock": 103,
         "unlimited": false
       },
       "472721953": {
         "name": "SWITCH 포켓몬스터 스칼렛",
-        "stock": 68,
+        "stock": 60,
         "unlimited": false
       },
       "472721954": {
         "name": "SWITCH 모여봐요 동물의 숲",
-        "stock": 935,
+        "stock": 916,
         "unlimited": false
       },
       "861611819": {
         "name": "SWITCH 슈퍼 마리오 파티 잼버리",
-        "stock": 395,
+        "stock": 361,
         "unlimited": false
       },
       "861611820": {
         "name": "SWITCH 젤다의 전설 지혜의 투영",
-        "stock": 17,
+        "stock": 13,
         "unlimited": false
       },
       "861611821": {
         "name": "SWITCH 포켓몬스터 소드",
-        "stock": 63,
+        "stock": 53,
         "unlimited": false
       },
       "861611822": {
         "name": "SWITCH 포켓몬스터 실드",
-        "stock": 76,
+        "stock": 75,
         "unlimited": false
       },
       "879304169": {
         "name": "SWITCH 피크민 4",
-        "stock": 74,
+        "stock": 72,
         "unlimited": false
       }
     }
@@ -497,6 +497,10 @@
     "2975589": {
       "name": "[닌텐도 스위치] 디지복셀 지구방위군",
       "sellingPrice": 63000
+    },
+    "14843546": {
+      "name": "닌텐도 스위치2 툼 레이더 아틀란티스의 유산 예약판(의상 DLC 포함, 2/12 출고)",
+      "sellingPrice": 69800
     },
     "6722211": {
       "name": "이이네 닌텐도 스위치 OLED 라이트 호환 조이콘 별의커비 스틱 커버",
